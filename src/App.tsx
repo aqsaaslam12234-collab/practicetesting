@@ -1,11 +1,14 @@
-
+import './App.css'
+import JsCode from "./components/jscode"
 
 
 function App() {
  
   return (
     <>
-     <JsCode />
+     <div>
+      <JsCode />
+     </div>
     </>
   )
 }
